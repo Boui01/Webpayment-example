@@ -18,15 +18,10 @@
       "th": "หน้าแสดง QR code สำหรับสแกนชำระค่าจอดรถของ Web pay ROBINSON",
       "en": "Page displaying a QR code to scan for parking fee payments for Web pay ROBINSON"
     },
-    "Robinson-webpay/หน้าแสดงใบเสร็จสำหรับการชำระค่าจอดรถ-ส่วนแรก.png": {
+    "Robinson-webpay/หน้าแสดงใบเสร็จสำหรับการชำระค่าจอดรถ.png": {
       "primary": 4,
       "th": "หน้าแสดงใบเสร็จสำหรับการชำระค่าจอดรถของ Web pay ROBINSON",
       "en": "Page displaying a parking fee receipt for Web pay ROBINSON"
-    },
-    "Robinson-webpay/หน้าแสดงใบเสร็จสำหรับการชำระค่าจอดรถ-ส่วนสอง.png": {
-      "primary": 5,
-      "th": "หน้าแสดงใบเสร็จสำหรับการชำระค่าจอดรถของ Web pay ROBINSON (ส่วนนี้จะมีปุุ่มบันทึกข้อมูลใบเสร็จออกมาเป็น PDF)",
-      "en": "Page displaying a parking fee receipt for Web pay ROBINSON (This page includes a button to save the receipt as a PDF)"
     },
     "Robinson-webpay/หน้าแสดงรายละเอียดการจอด.png": {
       "primary": 6,
